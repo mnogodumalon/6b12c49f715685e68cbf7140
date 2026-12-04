@@ -1,0 +1,20 @@
+{
+  "pages": {
+    "en": {
+      "Als Nächstes um {0} Uhr: {1}.": "Next at {0}: {1}.",
+      "Beamer-Ansicht": "Projector view",
+      "Freigegebene Fragen": "Approved questions",
+      "Gerade laufen: {0}.": "Now running: {0}.",
+      "Lege zuerst einen Vortrag an.": "Create a talk first.",
+      "Neuer Vortrag": "New talk",
+      "Noch keine Bewertung": "No ratings yet",
+      "Noch keine Frage zur Anzeige freigegeben.": "No questions approved for display yet.",
+      "Ohne Rückmeldung": "No feedback",
+      "QR-Code für die letzte Folie": "QR code for the last slide",
+      "Wie war die Länge?": "How was the length?",
+      "{0} im Programm — {1} bisher.": "{0} in the program — {1} so far.",
+      "Ø Sterne gesamt": "Avg. stars overall"
+    }
+  },
+  "v": 1
+}
